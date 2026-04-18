@@ -1,4 +1,5 @@
-
+## Run Online
+**Go to:** https://aistudio.google.com/apps/84f2dad6-6c00-4c7e-8da0-26a0af44d856?showAssistant=true&showPreview=true&fullscreenApplet=true
 
 ## Run Locally
 
